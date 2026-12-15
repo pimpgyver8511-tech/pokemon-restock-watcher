@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-14T13:50:03+00:00",
+ "checked_at": "2026-12-15T11:02:04+00:00",
  "interval_min": 20,
  "product": "Pokémon 30 Jahre Top-Trainer-Box",
  "price": {
@@ -41,7 +41,7 @@
    "shop_url": "https://www.mediamarkt.de/de/search.html?query=0196214144842",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "25.11. 09:15"
   },
   {
@@ -58,7 +58,7 @@
    "shop_url": "https://www.saturn.de/de/search.html?query=0196214144842",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "25.11. 09:15"
   },
   {
@@ -126,7 +126,7 @@
    "shop_url": "https://www.hugendubel.de/de/search?q=0196214144842",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": null
   },
   {
@@ -143,7 +143,7 @@
    "shop_url": "https://geizhals.de/pok-mon-30-jahre-top-trainer-box-a3942792.html",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "29.09. 20:33"
   },
   {
@@ -160,7 +160,7 @@
    "shop_url": "https://geizhals.eu/pok-mon-30-jahre-top-trainer-box-a3942792.html",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "29.09. 20:33"
   },
   {
@@ -177,7 +177,7 @@
    "shop_url": "https://geizhals.at/pok-mon-30-jahre-top-trainer-box-a3942792.html",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "13.11. 22:39"
   },
   {
@@ -194,7 +194,7 @@
    "shop_url": "https://pokeselect.nl/product/30th-celebration-elite-trainer-box",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "29.09. 21:10"
   },
   {
@@ -205,13 +205,13 @@
    "discovered": false,
    "ships_to_de": true,
    "status": "in_stock",
-   "price": 143.99,
+   "price": 143.9,
    "in_range": false,
    "url": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=0196214144842",
    "shop_url": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=0196214144842",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "09.10. 08:47"
   },
   {
@@ -228,7 +228,7 @@
    "shop_url": "https://www.tcgcheck.de/pokemon/set/de/30-jahre/30-jahre-top-trainer-box",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "29.09. 20:33"
   },
   {
@@ -296,7 +296,7 @@
    "shop_url": "https://geeksheaven.de/products/pokemon-30-jahre-top-trainer-box-deutsch-vorbestellung",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "21.11. 19:14"
   },
   {
@@ -313,7 +313,7 @@
    "shop_url": "https://cardcosmos.de/products/pokemon-30-jahre-top-trainer-box-deutsch",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": null
   },
   {
@@ -330,7 +330,7 @@
    "shop_url": "https://www.card-knights.de/products/pokemon-30-jahre-top-trainer-box-de",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": null
   },
   {
@@ -345,7 +345,7 @@
    "in_range": false,
    "url": "https://www.gate-to-the-games.de/Pokemon-30-Jahre-Top-Trainer-Box-deutsch",
    "shop_url": "https://www.gate-to-the-games.de/Pokemon-30-Jahre-Top-Trainer-Box-deutsch",
-   "error": null,
+   "error": "https://www.gate-to-the-games.de/Pokemon-30-Jahre-Top-Trainer-Box-deutsch: HTTP 503",
    "available_from": null,
    "last_ok": "2026-12-14T13:50+00:00",
    "last_restock": "08.12. 17:55"
@@ -364,7 +364,7 @@
    "shop_url": "https://www.toys-for-fun.com/de/pokemon-30-jahre-top-trainer-box.html",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "15.10. 07:13"
   },
   {
@@ -381,7 +381,7 @@
    "shop_url": "https://www.playingcards.de/pokemon-sammelkartenspiel-top-trainer-box-30-jahre-englisch.html",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": null
   },
   {
@@ -398,7 +398,7 @@
    "shop_url": "https://keepseven.de/product/pokemon-30-jahre-top-trainer-box-de/",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "16.11. 21:16"
   },
   {
@@ -415,7 +415,7 @@
    "shop_url": "https://www.grubi-co.at/de/sammelkarten/pokemon/special-editions-55/30-jahre.html",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "07.12. 17:19"
   },
   {
@@ -432,7 +432,7 @@
    "shop_url": "https://spielbrett.co.at/30-Jahre-Jubilaeum-Top-Trainer-Box-DE",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": null
   },
   {
@@ -449,7 +449,7 @@
    "shop_url": "https://www.spielraum.co.at/de/pokemon/product/30-jahre-top-trainer-box-de",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": null
   },
   {
@@ -466,7 +466,7 @@
    "shop_url": "https://www.playingcardshop.eu/pokemon-tcg-30th-celebration-elite-trainer-box.html",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": null
   },
   {
@@ -483,7 +483,7 @@
    "shop_url": "https://www.maxgaming.com/en/pokemon/pokemon-30th-celebration-elite-trainer-box",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": null
   },
   {
@@ -500,7 +500,7 @@
    "shop_url": "https://tcg-love.de/pokemon-30-jahre-top-trainer-box-deutsch/",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": null
   },
   {
@@ -517,7 +517,7 @@
    "shop_url": "https://www.speelkaartenwinkel.nl/pokemon-30th-celebration-elite-trainer-box.html",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": null
   },
   {
@@ -534,7 +534,7 @@
    "shop_url": "https://tcgworld.nl/products/30th-celebration-elite-trainer-box",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "02.11. 20:37"
   },
   {
@@ -585,7 +585,7 @@
    "shop_url": "https://globalcardshop.com/product/30th-celebration-elite-trainer-box/",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "11.12. 12:10"
   },
   {
@@ -602,7 +602,7 @@
    "shop_url": "https://masterofgames.es/en/elite-trainer-boxes/6678--preorder-english-pokemon-tcg-30th-celebration-elite-trainer-box-0196214144828.html",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": null
   },
   {
@@ -619,7 +619,7 @@
    "shop_url": "https://blackprism.de/products/30-jahre-top-trainer-box-deutsch-neu-ovp",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "09.12. 03:27"
   },
   {
@@ -636,7 +636,7 @@
    "shop_url": "https://feenturm.de/products/pokemon-tcg-30th-celebration-elite-trainer-box-deutsch-jetzt-vorbestellen-kopie",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "08.10. 18:52"
   },
   {
@@ -653,7 +653,7 @@
    "shop_url": "https://racoon-rises.com/products/pkm-30-jahre-top-trainer-box-de",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": null
   },
   {
@@ -670,7 +670,7 @@
    "shop_url": "https://www.mediamarkt.de/de/search.html?query=30+Jahre+Booster+Bundle",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "14.10. 11:45"
   },
   {
@@ -687,7 +687,7 @@
    "shop_url": "https://www.saturn.de/de/search.html?query=30+Jahre+Booster+Bundle",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "22.10. 08:01"
   },
   {
@@ -755,7 +755,7 @@
    "shop_url": "https://www.hugendubel.de/de/search?q=30+Jahre+Booster+Bundle",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": null
   },
   {
@@ -766,13 +766,13 @@
    "discovered": false,
    "ships_to_de": true,
    "status": "in_stock",
-   "price": 78.99,
+   "price": 78.0,
    "in_range": false,
    "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/214298170_-30-jahre-boosterbundle-de-pokemon.html",
    "shop_url": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=30+Jahre+Booster+Bundle",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "12.10. 10:29"
   },
   {
@@ -804,7 +804,7 @@
    "in_range": false,
    "url": "https://www.gate-to-the-games.de/Pokemon-30-Jahre-Booster-Bundle-deutsch",
    "shop_url": "https://www.gate-to-the-games.de/Pokemon-30-Jahre-Booster-Bundle-deutsch",
-   "error": null,
+   "error": "https://www.gate-to-the-games.de/Pokemon-30-Jahre-Booster-Bundle-deutsch: HTTP 503",
    "available_from": null,
    "last_ok": "2026-12-14T13:50+00:00",
    "last_restock": "04.12. 20:19"
@@ -823,7 +823,7 @@
    "shop_url": "https://www.playingcards.de/pokemon-sammelkartenspiel-boosterbundle-30-jahre-6-packungen-englisch.html",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": null
   },
   {
@@ -840,7 +840,7 @@
    "shop_url": "https://spielbrett.co.at/30-Jahre-Boosterbundle-DE",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": null
   },
   {
@@ -857,7 +857,7 @@
    "shop_url": "https://www.spielraum.co.at/de/pokemon/product/30-jahre-30c-boosterbundle-de",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": null
   },
   {
@@ -874,7 +874,7 @@
    "shop_url": "https://www.playingcardshop.eu/pokemon-tcg-30th-celebration-booster-bundle-6-packs.html",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": null
   },
   {
@@ -891,7 +891,7 @@
    "shop_url": "https://www.speelkaartenwinkel.nl/pokemon-30th-celebration-booster-bundle-6-pakjes.html",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": null
   },
   {
@@ -908,7 +908,7 @@
    "shop_url": "https://adventurecardz.de/products/pokemon-30-jahre-bundle-premium-deck-set-psiana-ex-nachtara-ex-jp-boosterbundle-de",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "25.11. 19:42"
   },
   {
@@ -925,7 +925,7 @@
    "shop_url": "https://blackprism.de/products/30-jahre-booster-bundle-deutsch-neu-ovp",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "09.12. 03:27"
   },
   {
@@ -942,7 +942,7 @@
    "shop_url": "https://cardcosmos.de/products/pokemon-30-jahre-boosterbundle-deutsch",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "30.10. 20:20"
   },
   {
@@ -959,7 +959,7 @@
    "shop_url": "https://feenturm.de/products/pokemon-tcg-30th-celebration-booster-bundle-deutsch-jetzt-vorbestellen",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "08.10. 18:52"
   },
   {
@@ -976,7 +976,7 @@
    "shop_url": "https://geeksheaven.de/products/pokemon-30-jahre-booster-bundle-deutsch",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "16.11. 21:16"
   },
   {
@@ -993,7 +993,7 @@
    "shop_url": "https://tcgworld.nl/products/30th-celebration-booster-bundle",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": "26.10. 18:30"
   },
   {
@@ -1010,7 +1010,7 @@
    "shop_url": "https://www.card-knights.de/products/pokemon-karmesin-purpur-30-jahre-boosterbundle-6-booster-de",
    "error": null,
    "available_from": null,
-   "last_ok": "2026-12-14T13:50+00:00",
+   "last_ok": "2026-12-15T11:02+00:00",
    "last_restock": null
   }
  ],
@@ -1201,7 +1201,7 @@
    "url": "https://www.discounto.de/Prospekte/Anbieter:Mac-Geiz/"
   },
   {
-   "id": "1b6c0053-5a92-49d0-b991-d39c7620962d",
+   "id": "3a06de68-8e75-431a-a621-a219f6000a4c",
    "kind": "pokemon",
    "product": null,
    "store": "GLOBUS",
@@ -1210,10 +1210,10 @@
    "price": 6.99,
    "valid_from": "2026-12-13",
    "valid_until": "2026-12-19",
-   "url": "https://www.kaufda.de/contentViewer/static/6e562a3b-d1ab-4b9a-a18e-19eb429e77e8?lat=51.3197&lng=12.3714&zip=04275&page=23&productId=1b6c0053-5a92-49d0-b991-d39c7620962d"
+   "url": "https://www.kaufda.de/contentViewer/static/6e562a3b-d1ab-4b9a-a18e-19eb429e77e8?lat=51.3197&lng=12.3714&zip=04275&page=23&productId=3a06de68-8e75-431a-a621-a219f6000a4c"
   },
   {
-   "id": "6bb642a1-666c-489e-ab1e-e6216c367830",
+   "id": "64f3393f-44c7-48ec-93fb-5c81a6bca702",
    "kind": "pokemon",
    "product": null,
    "store": "Penny",
@@ -1222,7 +1222,7 @@
    "price": 6.99,
    "valid_from": "2026-12-16",
    "valid_until": "2026-12-19",
-   "url": "https://www.kaufda.de/contentViewer/static/dfbe7cbf-f864-4382-b156-ab7559605427?lat=51.3197&lng=12.3714&zip=04275&page=33&productId=6bb642a1-666c-489e-ab1e-e6216c367830"
+   "url": "https://www.kaufda.de/contentViewer/static/dfbe7cbf-f864-4382-b156-ab7559605427?lat=51.3197&lng=12.3714&zip=04275&page=33&productId=64f3393f-44c7-48ec-93fb-5c81a6bca702"
   },
   {
    "id": "mg-26116948",
@@ -1238,7 +1238,7 @@
    "source": "marktguru"
   },
   {
-   "id": "a5a73a22-a76c-4373-9fb8-824f92f03d5d",
+   "id": "b0491b82-c1e3-42ec-8e48-e33361c63c19",
    "kind": "pokemon",
    "product": null,
    "store": "Penny",
@@ -1247,7 +1247,7 @@
    "price": 9.99,
    "valid_from": "2026-12-16",
    "valid_until": "2026-12-19",
-   "url": "https://www.kaufda.de/contentViewer/static/dfbe7cbf-f864-4382-b156-ab7559605427?lat=51.3197&lng=12.3714&zip=04275&page=33&productId=a5a73a22-a76c-4373-9fb8-824f92f03d5d"
+   "url": "https://www.kaufda.de/contentViewer/static/dfbe7cbf-f864-4382-b156-ab7559605427?lat=51.3197&lng=12.3714&zip=04275&page=33&productId=b0491b82-c1e3-42ec-8e48-e33361c63c19"
   },
   {
    "id": "mg-26117093",
@@ -1275,7 +1275,7 @@
    "url": "https://www.kaufda.de/contentViewer/static/c39b415a-30e8-4853-9198-456112765e21?lat=51.3197&lng=12.3714&zip=04275&page=2&productId=dae065ec-291d-4668-923b-5b1a3ab9bf80"
   },
   {
-   "id": "911bee68-ded5-406f-b29c-257caeaa462e",
+   "id": "a3e6f7e6-48e1-4f2c-a4ce-f64792bcbe1c",
    "kind": "pokemon",
    "product": null,
    "store": "GLOBUS",
@@ -1284,7 +1284,7 @@
    "price": 12.99,
    "valid_from": "2026-12-13",
    "valid_until": "2026-12-19",
-   "url": "https://www.kaufda.de/contentViewer/static/6e562a3b-d1ab-4b9a-a18e-19eb429e77e8?lat=51.3197&lng=12.3714&zip=04275&page=23&productId=911bee68-ded5-406f-b29c-257caeaa462e"
+   "url": "https://www.kaufda.de/contentViewer/static/6e562a3b-d1ab-4b9a-a18e-19eb429e77e8?lat=51.3197&lng=12.3714&zip=04275&page=23&productId=a3e6f7e6-48e1-4f2c-a4ce-f64792bcbe1c"
   },
   {
    "id": "2e23b789-a697-4431-a150-cafbbed16d0c",
@@ -1323,7 +1323,7 @@
    "url": "https://www.kaufda.de/contentViewer/static/92c3bcd1-f7e2-47c7-bb79-e81abd72495c?lat=51.3197&lng=12.3714&zip=04275&page=3&productId=46e3318f-58c9-4d04-822a-942b788e087a"
   },
   {
-   "id": "c4c769ce-8950-4168-9aa4-af7d78a6c804",
+   "id": "c6f3f19a-fac4-4327-aeac-03a6a3f04974",
    "kind": "pokemon",
    "product": null,
    "store": "GLOBUS",
@@ -1332,7 +1332,7 @@
    "price": 14.99,
    "valid_from": "2026-12-13",
    "valid_until": "2026-12-19",
-   "url": "https://www.kaufda.de/contentViewer/static/6e562a3b-d1ab-4b9a-a18e-19eb429e77e8?lat=51.3197&lng=12.3714&zip=04275&page=23&productId=c4c769ce-8950-4168-9aa4-af7d78a6c804"
+   "url": "https://www.kaufda.de/contentViewer/static/6e562a3b-d1ab-4b9a-a18e-19eb429e77e8?lat=51.3197&lng=12.3714&zip=04275&page=23&productId=c6f3f19a-fac4-4327-aeac-03a6a3f04974"
   },
   {
    "id": "0c7a7f48-d136-40a0-a115-19b00b78687b",
@@ -1347,7 +1347,7 @@
    "url": "https://www.kaufda.de/contentViewer/static/c4b1a9c4-8c3f-4a15-b194-4083ca111a47?lat=51.3197&lng=12.3714&zip=04275&page=34&productId=0c7a7f48-d136-40a0-a115-19b00b78687b"
   },
   {
-   "id": "c74abc54-9490-47ea-af83-53545d48a9ad",
+   "id": "eb155f62-fb72-483d-88aa-9638dbe45c88",
    "kind": "pokemon",
    "product": null,
    "store": "GLOBUS",
@@ -1356,7 +1356,7 @@
    "price": 16.99,
    "valid_from": "2026-12-13",
    "valid_until": "2026-12-19",
-   "url": "https://www.kaufda.de/contentViewer/static/6e562a3b-d1ab-4b9a-a18e-19eb429e77e8?lat=51.3197&lng=12.3714&zip=04275&page=23&productId=c74abc54-9490-47ea-af83-53545d48a9ad"
+   "url": "https://www.kaufda.de/contentViewer/static/6e562a3b-d1ab-4b9a-a18e-19eb429e77e8?lat=51.3197&lng=12.3714&zip=04275&page=23&productId=eb155f62-fb72-483d-88aa-9638dbe45c88"
   },
   {
    "id": "d31fd4b0-c020-48f0-9e8a-ed03d650897d",
@@ -1371,7 +1371,7 @@
    "url": "https://www.kaufda.de/contentViewer/static/92c3bcd1-f7e2-47c7-bb79-e81abd72495c?lat=51.3197&lng=12.3714&zip=04275&page=3&productId=d31fd4b0-c020-48f0-9e8a-ed03d650897d"
   },
   {
-   "id": "2472c26e-df81-42a0-aa46-e60390322a00",
+   "id": "0c407b5c-8b45-45c9-8322-57e225bcc034",
    "kind": "pokemon",
    "product": null,
    "store": "GLOBUS",
@@ -1380,7 +1380,7 @@
    "price": 24.99,
    "valid_from": "2026-12-13",
    "valid_until": "2026-12-19",
-   "url": "https://www.kaufda.de/contentViewer/static/6e562a3b-d1ab-4b9a-a18e-19eb429e77e8?lat=51.3197&lng=12.3714&zip=04275&page=23&productId=2472c26e-df81-42a0-aa46-e60390322a00"
+   "url": "https://www.kaufda.de/contentViewer/static/6e562a3b-d1ab-4b9a-a18e-19eb429e77e8?lat=51.3197&lng=12.3714&zip=04275&page=23&productId=0c407b5c-8b45-45c9-8322-57e225bcc034"
   },
   {
    "id": "dcf6acf8-a675-47ca-8a42-4530d1eedcda",
@@ -1481,7 +1481,7 @@
    "url": "https://www.kaufda.de/contentViewer/static/bd39aaea-8627-4e67-8054-bc24de549da9?lat=51.3197&lng=12.3714&zip=04275&page=13&productId=477516b1-0fad-4592-8fc0-d949b432310f"
   },
   {
-   "id": "44d97b03-0192-4c5c-ae43-60ea4a5a8559",
+   "id": "6f2e64a8-2025-4674-bbfb-f24d33ffd074",
    "kind": "pokemon",
    "product": null,
    "store": "Penny",
@@ -1490,7 +1490,7 @@
    "price": 39.99,
    "valid_from": "2026-12-16",
    "valid_until": "2026-12-19",
-   "url": "https://www.kaufda.de/contentViewer/static/dfbe7cbf-f864-4382-b156-ab7559605427?lat=51.3197&lng=12.3714&zip=04275&page=33&productId=44d97b03-0192-4c5c-ae43-60ea4a5a8559"
+   "url": "https://www.kaufda.de/contentViewer/static/dfbe7cbf-f864-4382-b156-ab7559605427?lat=51.3197&lng=12.3714&zip=04275&page=33&productId=6f2e64a8-2025-4674-bbfb-f24d33ffd074"
   },
   {
    "id": "mg-26116873",
